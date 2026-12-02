@@ -1,0 +1,41 @@
+## Priyanshu Yadav
+
+**Software Engineer | AI Engineer** · Bengaluru, India
+
+I build retrieval-augmented AI assistants, enterprise web platforms and full-stack applications, and I take them from requirements and architecture through testing, deployment and production support. I'm currently a Software Engineer at [Impelsys](https://www.impelsys.com), delivering web platforms and AI applications for global clients.
+
+### What I work on
+
+- **Generative AI and RAG.** Knowledge ingestion, embeddings, vector retrieval, context construction, tool calling and LLM response generation. I built and deployed a production HR assistant in Microsoft Teams that connects Outlook, OneDrive and internal documents.
+- **Enterprise web platforms.** React frontends and Java backends on Adobe Experience Manager (Sling Models, OSGi, Servlets, JCR, HTL). CMS delivery on WordPress, Shopify and Drupal across 6+ client engagements.
+- **Full-stack product engineering.** Node.js, Express, MongoDB, PostgreSQL, Redis, Docker and REST APIs, with tests and CI from the start.
+
+### Featured projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**NexaMart**](https://github.com/priyanshu0169/medusa-marketplace) | Multi-vendor marketplace: vendor onboarding, product moderation, business-buyer verification and marketplace orders, configured for India (INR, GST, COD) | MedusaJS 2, Next.js, TypeScript, PostgreSQL, Redis, Docker |
+| [**Turtle**](https://github.com/priyanshu0169/Turtle) | Fashion storefront with guest carts, PayPal Sandbox checkout, order tracking and an admin dashboard, plus an API covered by integration tests | React 19, Redux Toolkit, Express 5, MongoDB, Tailwind CSS |
+
+Both are portfolio projects. Each README states what is implemented, what is simulated and what is not production-ready.
+
+### Tech stack
+
+**Languages:** JavaScript, TypeScript, Python, Java, PHP, SQL
+**AI:** LLM APIs, RAG pipelines, embeddings, Qdrant, LangChain, prompt engineering, evaluation, Claude Code, MCP
+**Frontend:** React, Next.js, Redux Toolkit, Tailwind CSS, Vite
+**Backend:** Node.js, Express, MedusaJS, AEM (Sling, OSGi), REST APIs
+**Data:** PostgreSQL, MongoDB, MySQL, Redis
+**Delivery:** Docker, GitHub Actions, Vercel, Git-based CI/CD
+**CMS and commerce:** Adobe Experience Manager, WordPress, Shopify, Magento, Strapi, Drupal
+
+### Certifications
+
+- [AWS Certified AI Practitioner](https://cp.certmetrics.com/amazon/en/public/verify/credential/a393a9122cf04bedb1ee313907eff846) · Amazon Web Services, 2026
+- [Claude Code in Action](https://verify.skilljar.com/c/pk6fdfu6qd4p) · Anthropic Academy, 2026
+- [Adobe Commerce Optimizer Foundations](https://certification.adobe.com/pdf/course/id/1083318) · Adobe
+- [Learning Data Analytics Part 2](https://www.linkedin.com/learning/certificates/c7b68ff3ec520f118a14c84cbd128eb660a79b2f9ddad853dcb708f8d5c2d15f) · LinkedIn Learning
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/priyanshu-yadav-00a420285) · [priyanshuyadav709@gmail.com](mailto:priyanshuyadav709@gmail.com) · [Repositories](https://github.com/priyanshu0169?tab=repositories)
