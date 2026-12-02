@@ -14,10 +14,11 @@ I build retrieval-augmented AI assistants, enterprise web platforms and full-sta
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [**ImpelIQ**](https://github.com/priyanshu0169/ImpelIQ) | RAG website assistant: polite crawler, hybrid dense + BM25 retrieval, LLM reranking, streaming API, embeddable widget and an evaluation dashboard (MRR, nDCG, LLM judge). Built at Impelsys, published with permission as code only | Python, LangChain, Qdrant, FastAPI, Gradio |
 | [**NexaMart**](https://github.com/priyanshu0169/medusa-marketplace) | Multi-vendor marketplace: vendor onboarding, product moderation, business-buyer verification and marketplace orders, configured for India (INR, GST, COD) | MedusaJS 2, Next.js, TypeScript, PostgreSQL, Redis, Docker |
 | [**Turtle**](https://github.com/priyanshu0169/Turtle) | Fashion storefront with guest carts, PayPal Sandbox checkout, order tracking and an admin dashboard, plus an API covered by integration tests | React 19, Redux Toolkit, Express 5, MongoDB, Tailwind CSS |
 
-Both are portfolio projects. Each README states what is implemented, what is simulated and what is not production-ready.
+Each README states what is implemented, what is simulated and what is not production-ready.
 
 ### Tech stack
 
