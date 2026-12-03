@@ -14,7 +14,7 @@ I build retrieval-augmented AI assistants, enterprise web platforms and full-sta
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [**Grounded Site Assistant**](https://github.com/priyanshu0169/grounded-site-assistant) | RAG website assistant: polite crawler, hybrid dense + BM25 retrieval, LLM reranking with a no-answer floor, streaming API, embeddable widget, WordPress plugin and an evaluation dashboard (MRR, nDCG, LLM judge). Developed during my work at Impelsys (originally ImpelIQ); the public version is code only | Python, LangChain, Qdrant, FastAPI, Gradio |
+| [**Grounded Site Assistant**](https://github.com/priyanshu0169/grounded-site-assistant) | RAG website assistant: polite crawler, hybrid dense + BM25 retrieval, LLM reranking with a no-answer floor, streaming API, embeddable widget, WordPress plugin and an evaluation dashboard (MRR, nDCG, LLM judge). Personal proof of concept, built independently (originally named ImpelIQ) | Python, LangChain, Qdrant, FastAPI, Gradio |
 | [**NexaMart**](https://github.com/priyanshu0169/medusa-marketplace) | Multi-vendor marketplace: vendor onboarding, product moderation, business-buyer verification and marketplace orders, configured for India (INR, GST, COD) | MedusaJS 2, Next.js, TypeScript, PostgreSQL, Redis, Docker |
 | [**Turtle**](https://github.com/priyanshu0169/Turtle) | Fashion storefront with guest carts, PayPal Sandbox checkout, order tracking and an admin dashboard, plus an API covered by integration tests | React 19, Redux Toolkit, Express 5, MongoDB, Tailwind CSS |
 
